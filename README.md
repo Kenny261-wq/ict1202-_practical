@@ -1,0 +1,2 @@
+# ict1202-_practical
+PROGRAMMING FUNDAMENTALS
